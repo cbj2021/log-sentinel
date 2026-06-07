@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sentinel_core.dir/src/db.cpp.o -c /home/cbj/log-sentinel/src/db.cpp",
+  "file": "/home/cbj/log-sentinel/src/db.cpp",
+  "output": "CMakeFiles/sentinel_core.dir/src/db.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sentinel_core.dir/src/parser.cpp.o -c /home/cbj/log-sentinel/src/parser.cpp",
+  "file": "/home/cbj/log-sentinel/src/parser.cpp",
+  "output": "CMakeFiles/sentinel_core.dir/src/parser.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sentinel_core.dir/src/engine.cpp.o -c /home/cbj/log-sentinel/src/engine.cpp",
+  "file": "/home/cbj/log-sentinel/src/engine.cpp",
+  "output": "CMakeFiles/sentinel_core.dir/src/engine.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sentinel_core.dir/src/ingestor.cpp.o -c /home/cbj/log-sentinel/src/ingestor.cpp",
+  "file": "/home/cbj/log-sentinel/src/ingestor.cpp",
+  "output": "CMakeFiles/sentinel_core.dir/src/ingestor.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sentinel_core.dir/src/graph.cpp.o -c /home/cbj/log-sentinel/src/graph.cpp",
+  "file": "/home/cbj/log-sentinel/src/graph.cpp",
+  "output": "CMakeFiles/sentinel_core.dir/src/graph.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/log-sentinel.dir/src/main.cpp.o -c /home/cbj/log-sentinel/src/main.cpp",
+  "file": "/home/cbj/log-sentinel/src/main.cpp",
+  "output": "CMakeFiles/log-sentinel.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/cbj/log-sentinel/build",
+  "command": "/usr/bin/c++  -I/home/cbj/log-sentinel/include -I/usr/include/graphviz -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/unit_tests.dir/tests/unit_tests.cpp.o -c /home/cbj/log-sentinel/tests/unit_tests.cpp",
+  "file": "/home/cbj/log-sentinel/tests/unit_tests.cpp",
+  "output": "CMakeFiles/unit_tests.dir/tests/unit_tests.cpp.o"
+}
+]

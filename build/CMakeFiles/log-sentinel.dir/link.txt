@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/log-sentinel.dir/link.d "CMakeFiles/log-sentinel.dir/src/main.cpp.o" -o log-sentinel  libsentinel_core.a /usr/lib/x86_64-linux-gnu/libcrypto.so -lsqlite3 -ljansson -lgvc -lcgraph -lcdt

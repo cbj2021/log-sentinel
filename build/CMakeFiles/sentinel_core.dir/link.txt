@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsentinel_core.a CMakeFiles/sentinel_core.dir/src/db.cpp.o CMakeFiles/sentinel_core.dir/src/parser.cpp.o CMakeFiles/sentinel_core.dir/src/engine.cpp.o CMakeFiles/sentinel_core.dir/src/ingestor.cpp.o CMakeFiles/sentinel_core.dir/src/graph.cpp.o
+/usr/bin/ranlib libsentinel_core.a

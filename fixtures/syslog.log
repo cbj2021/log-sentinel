@@ -1,0 +1,4 @@
+Nov 14 22:13:20 webserver sshd[1234]: Failed password for bob from 10.0.0.5 port 22 ssh2
+Nov 14 22:13:22 webserver sshd[1234]: Failed password for root from 10.0.0.5 port 22 ssh2
+Nov 14 22:13:24 webserver sshd[1235]: Accepted publickey for alice from 192.168.1.10
+Nov 14 22:13:26 webserver cron[999]: pam_unix(cron:session): session opened for user root

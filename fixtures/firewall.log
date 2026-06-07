@@ -1,0 +1,3 @@
+CEF:0|Acme|Firewall|1.0|100|Port Scan Detected|9|src=203.0.113.5 dst=10.0.0.1 proto=TCP
+CEF:0|Acme|Firewall|1.0|200|Outbound HTTPS|2|src=10.0.0.10 dst=93.184.216.34 proto=TCP
+CEF:0|Acme|Firewall|1.0|101|Brute Force|8|src=198.51.100.7 dst=10.0.0.1 proto=TCP

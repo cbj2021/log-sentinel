@@ -1,0 +1,6 @@
+/home/cbj/log-sentinel/build/CMakeFiles/sentinel_core.dir
+/home/cbj/log-sentinel/build/CMakeFiles/log-sentinel.dir
+/home/cbj/log-sentinel/build/CMakeFiles/unit_tests.dir
+/home/cbj/log-sentinel/build/CMakeFiles/test.dir
+/home/cbj/log-sentinel/build/CMakeFiles/edit_cache.dir
+/home/cbj/log-sentinel/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,5 @@
+{"timestamp": "2023-11-14T22:13:20Z", "level": "error", "message": "database connection failed", "latency": 120}
+{"timestamp": "2023-11-14T22:13:25Z", "level": "warn", "message": "query: UNION SELECT * FROM users--", "latency": 80}
+{"timestamp": "2023-11-14T22:13:30Z", "level": "info", "message": "slow request to /api/export", "latency": 1200}
+{"timestamp": "2023-11-14T22:13:35Z", "level": "info", "message": "GET /health 200 OK", "latency": 10}
+{"timestamp": "2023-11-14T22:13:40Z", "level": "error", "message": "timeout connecting to cache", "latency": 600}
